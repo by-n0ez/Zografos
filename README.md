@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/logo.png" width="160" alt="Zografos logo">
+
 # Zografos
 
 **Real-time anime upscaling with OpenGL compute shaders**
