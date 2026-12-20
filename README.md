@@ -23,9 +23,13 @@ Zografos runs locally. Open a video, drag the dividers over a face or subtitle, 
 
 **480p input → Zografos v6 1080p output**
 
+![Motion demo: 480p input on the left and Zografos v6 1080p output on the right](docs/demo/demo.gif)
+
+<sub>2-second motion loop: 480p input on the left, Zografos v6 1080p output on the right. The divider splits the frame at the center.</sub>
+
 ![480p input on the left and Zografos v6 1080p output on the right](docs/demo/split-input-output.png)
 
-<sub>Left: 480p input (854 × 358, shown enlarged with bilinear filtering). Right: Zografos v6 rendered at 1920 × 804 from the same frame. The divider splits the frame at the center.</sub>
+<sub>Still frame — left: 480p input (854 × 358, shown enlarged with bilinear filtering). Right: Zografos v6 rendered at 1920 × 804 from the same frame. The divider splits the frame at the center.</sub>
 
 ![Face detail: 480p input on the left and Zografos v6 1080p output on the right](docs/demo/detail-input-output.png)
 
@@ -122,4 +126,4 @@ Build once per resolution. Upload each new frame to the same texture and call `r
 
 ## Credits and license
 
-[MIT](LICENSE) © 2026 by-n0ez. The v4 weights and chroma tables are included as NumPy arrays. V5 and v6 incorporate [Anime4K CNN x2 M by bloc97](https://github.com/bloc97/Anime4K/blob/7684e9586f8dcc738af08a1cdceb024cc184f426/glsl/Upscale/Anime4K_Upscale_CNN_x2_M.glsl). The [vendored shader](zografos/anime.glsl) retains its original MIT notice and copyright. ArtCNN appears only as a benchmark reference. No training data or video clips are distributed. The demo still in [docs/demo](docs/demo/) is third-party animation material included for illustration only and is not covered by the MIT license.
+[MIT](LICENSE) © 2026 by-n0ez. The v4 weights and chroma tables are included as NumPy arrays. V5 and v6 incorporate [Anime4K CNN x2 M by bloc97](https://github.com/bloc97/Anime4K/blob/7684e9586f8dcc738af08a1cdceb024cc184f426/glsl/Upscale/Anime4K_Upscale_CNN_x2_M.glsl). The [vendored shader](zografos/anime.glsl) retains its original MIT notice and copyright. ArtCNN appears only as a benchmark reference. No training data or video clips are distributed. The demo stills and GIF in [docs/demo](docs/demo/) are third-party animation material included for illustration only and are not covered by the MIT license.
