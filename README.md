@@ -9,11 +9,25 @@
 ![OpenGL](https://img.shields.io/badge/OpenGL-4.5-f7d271?style=flat-square)
 [![Release](https://img.shields.io/github/v/release/by-n0ez/Zografos?style=flat-square)](https://github.com/by-n0ez/Zografos/releases)
 
-[Get started](#quick-start) · [Choose a model](#models) · [Benchmarks](#benchmarks) · [Python API](#python-api)
+[Demo](#demo) · [Get started](#quick-start) · [Choose a model](#models) · [Benchmarks](#benchmarks) · [Python API](#python-api)
 
 </div>
 
 Zografos runs locally. Open a video, drag the dividers over a face or subtitle, then step through the motion frame by frame. The preview uses the same decoded frame for every pane. All model parameters ship with the package. No PyTorch, CUDA toolkit or API key is required.
+
+## Demo
+
+**480p → 1080p real frame, Zografos v6 (two 1.5× passes)**
+
+![Before and after split comparison](docs/demo/before-after-split.png)
+
+<sub>Left half: 854 × 358 input upscaled with Lanczos3. Right half: Zografos v6 rendered at 1920 × 804. The divider splits the same frame at the center.</sub>
+
+![Before and after face detail](docs/demo/before-after-detail.png)
+
+<sub>1:1 crop of the face: Lanczos3 baseline on the left, Zografos v6 on the right. Sharpness in this crop rises from 1536.5 to 3718.3 in Laplacian variance (about 2.4×).</sub>
+
+[Full output](docs/demo/zografos-v6-1080p.png) · [Demo notes and render details](docs/demo/README.md)
 
 ## Quick start
 
@@ -104,4 +118,4 @@ Build once per resolution. Upload each new frame to the same texture and call `r
 
 ## Credits and license
 
-[MIT](LICENSE) © 2026 by-n0ez. The v4 weights and chroma tables are included as NumPy arrays. V5 and v6 incorporate [Anime4K CNN x2 M by bloc97](https://github.com/bloc97/Anime4K/blob/7684e9586f8dcc738af08a1cdceb024cc184f426/glsl/Upscale/Anime4K_Upscale_CNN_x2_M.glsl). The [vendored shader](zografos/anime.glsl) retains its original MIT notice and copyright. ArtCNN appears only as a benchmark reference. No training data or video clips are distributed.
+[MIT](LICENSE) © 2026 by-n0ez. The v4 weights and chroma tables are included as NumPy arrays. V5 and v6 incorporate [Anime4K CNN x2 M by bloc97](https://github.com/bloc97/Anime4K/blob/7684e9586f8dcc738af08a1cdceb024cc184f426/glsl/Upscale/Anime4K_Upscale_CNN_x2_M.glsl). The [vendored shader](zografos/anime.glsl) retains its original MIT notice and copyright. ArtCNN appears only as a benchmark reference. No training data or video clips are distributed. The demo still in [docs/demo](docs/demo/) is third-party animation material included for illustration only and is not covered by the MIT license.
