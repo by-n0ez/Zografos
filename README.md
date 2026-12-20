@@ -1,19 +1,21 @@
-<div align="center">
-
-<img src="docs/assets/logo.png" width="160" alt="Zografos logo">
-
-# Zografos
-
-**Real-time anime upscaling with OpenGL compute shaders**
-
-[![MIT](https://img.shields.io/badge/license-MIT-b3ffce?style=flat-square)](LICENSE)
-![Python](https://img.shields.io/badge/Python-3.10%2B-778ce4?style=flat-square)
-![OpenGL](https://img.shields.io/badge/OpenGL-4.5-f7d271?style=flat-square)
-[![Release](https://img.shields.io/github/v/release/by-n0ez/Zografos?style=flat-square)](https://github.com/by-n0ez/Zografos/releases)
-
-[Demo](#demo) · [Get started](#quick-start) · [Choose a model](#models) · [Benchmarks](#benchmarks) · [Python API](#python-api)
-
-</div>
+<table border="0" cellspacing="0" cellpadding="0">
+<tr>
+<td align="left" valign="middle" width="172">
+  <img src="docs/assets/logo.png" width="144" alt="Zografos logo">
+</td>
+<td align="left" valign="middle">
+  <h1>Zografos</h1>
+  <p><strong>Real-time anime upscaling with OpenGL compute shaders</strong></p>
+  <p>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-b3ffce?style=flat-square" alt="MIT license"></a>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-778ce4?style=flat-square" alt="Python 3.10+">
+    <img src="https://img.shields.io/badge/OpenGL-4.5-f7d271?style=flat-square" alt="OpenGL 4.5">
+    <a href="https://github.com/by-n0ez/Zografos/releases"><img src="https://img.shields.io/github/v/release/by-n0ez/Zografos?style=flat-square" alt="Latest release"></a>
+  </p>
+  <p><a href="#demo">Demo</a> · <a href="#quick-start">Get started</a> · <a href="#models">Choose a model</a> · <a href="#benchmarks">Benchmarks</a> · <a href="#python-api">Python API</a></p>
+</td>
+</tr>
+</table>
 
 Zografos runs locally. Open a video, drag the dividers over a face or subtitle, then step through the motion frame by frame. The preview uses the same decoded frame for every pane. All model parameters ship with the package. No PyTorch, CUDA toolkit or API key is required.
 
