@@ -17,15 +17,15 @@ Zografos runs locally. Open a video, drag the dividers over a face or subtitle, 
 
 ## Demo
 
-**480p → 1080p real frame, Zografos v6 (two 1.5× passes)**
+**480p input → Zografos v6 1080p output**
 
-![Before and after split comparison](docs/demo/before-after-split.png)
+![480p input on the left and Zografos v6 1080p output on the right](docs/demo/split-input-output.png)
 
-<sub>Left half: 854 × 358 input upscaled with Lanczos3. Right half: Zografos v6 rendered at 1920 × 804. The divider splits the same frame at the center.</sub>
+<sub>Left: 480p input (854 × 358, shown enlarged with bilinear filtering). Right: Zografos v6 rendered at 1920 × 804 from the same frame. The divider splits the frame at the center.</sub>
 
-![Before and after face detail](docs/demo/before-after-detail.png)
+![Face detail: 480p input on the left and Zografos v6 1080p output on the right](docs/demo/detail-input-output.png)
 
-<sub>1:1 crop of the face: Lanczos3 baseline on the left, Zografos v6 on the right. Sharpness in this crop rises from 1536.5 to 3718.3 in Laplacian variance (about 2.4×).</sub>
+<sub>1:1 face crop: 480p input on the left, Zografos v6 1080p result on the right.</sub>
 
 [Full output](docs/demo/zografos-v6-1080p.png) · [Demo notes and render details](docs/demo/README.md)
 
